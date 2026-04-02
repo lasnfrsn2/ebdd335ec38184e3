@@ -1,0 +1,9 @@
+Video URL:
+https://lasnfrsn2.github.io/player/?list=https://raw.githubusercontent.com/lasnfrsn2/ebdd335ec38184e3/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lasnfrsn2.github.io/player/?list=https://raw.githubusercontent.com/lasnfrsn2/ebdd335ec38184e3/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs (CR)): https://user-images.lasyhost.tech/subtitles/4ba0937d4da7ceecc95cd6c267957fbe.ass
+  - eng (English Subs (CR)): https://user-images.lasyhost.tech/subtitles/a8424be1dc7b6ed647e9cf1df72e2baa.ass
